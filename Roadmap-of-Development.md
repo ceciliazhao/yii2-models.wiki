@@ -13,4 +13,4 @@
 * Feb. 5, 2016
 
 ### 2.0.x Release
-* Every four weeks after previous release, at most half of year.
+* Every four weeks after previous release. The longest supporting period is half a year.
