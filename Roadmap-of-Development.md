@@ -8,6 +8,7 @@
 
 ### 2.0.0-beta1
 * Mar. 4, 2016
+* The first beta marks the final feature freeze, all changes hereafter commits are only stabilization/fixes only.
 
 ### 2.0.0-beta2
 * Mar. 18, 2016
