@@ -14,5 +14,5 @@ These are thoughts additional to [Open Issues](https://github.com/vistart/yii2-m
 
 # [BaseUserRelationModel](https://github.com/vistart/yii2-models/blob/master/models/BaseUserRelationModel.php)
 
-* inherits from [BaseBlameableModel]
-* uses [UserRelationTrait](https://github.com/vistart/yii2-models/blob/master/traits/UserRelationTrait.php)
+* inherits from [BaseBlameableModel](https://github.com/vistart/yii2-models/blob/master/models/BaseBlameableModel.php)
+* uses [UserRelationTrait](https://github.com/vistart/yii2-models/blob/master/traits/UserRelationTrait.php), which contains [MultipleBlameableTrait](https://github.com/vistart/yii2-models/blob/master/traits/MultipleBlameableTrait.php), and some methods aliases.
