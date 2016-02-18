@@ -25,3 +25,4 @@
 
 ### 2.0.x Release
 * Every four weeks after previous release. The longest supporting period is half a year.
+* If severe problems found at latest release, we will publish new release in time.
