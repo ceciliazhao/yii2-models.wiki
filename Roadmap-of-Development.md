@@ -1,6 +1,6 @@
 ## Roadmap
 
-### [2.0.0-alpha1](https://github.com/vistart/yii2-models/releases/tag/2.0.0-alpha1)
+### 2.0.0-alpha1
 * Jan. 29, 2016
 
 ### [2.0.0-alpha2](https://github.com/vistart/yii2-models/releases/tag/2.0.0-alpha2)
