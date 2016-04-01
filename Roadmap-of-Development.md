@@ -13,7 +13,7 @@
 ### [2.0.0-beta2](https://github.com/vistart/yii2-models/releases/tag/2.0.0-beta2)
 * Mar. 18, 2016
 
-### 2.0.0-RC1
+### [2.0.0-RC1](https://github.com/vistart/yii2-models/releases/tag/2.0.0-rc1)
 * Apr. 1, 2016
 
 ### 2.0.0-RC2
