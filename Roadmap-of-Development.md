@@ -19,7 +19,7 @@
 ### [2.0.0-RC2](https://github.com/vistart/yii2-models/releases/tag/2.0.0-rc2)
 * Apr. 8, 2016
 
-### 2.0.0 Release
+### [2.0.0 Release](https://github.com/vistart/yii2-models/releases/tag/2.0.0)
 * Apr. 15, 2016.
 * The supporting period of previous release will be ended.
 
